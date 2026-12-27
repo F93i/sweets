@@ -391,6 +391,74 @@ body.lock{overflow:hidden}
 .qty span{min-width:20px;text-align:center}
 .del{width:36px;height:36px;color:var(--pink-ink);font-size:22px}
 .clear{margin-top:8px;color:var(--muted);font-size:13px;text-decoration:underline}
+
+.mini .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.chips button{min-height:30px;padding:1px 9px;border-radius:999px;border:1px solid var(--line);font:inherit;font-size:12px;background:none;color:var(--text);cursor:pointer}
+.chips button.on{background:var(--gold);color:var(--cream);border-color:var(--gold)}
+.mini .pr{grid-column:1}
+.mini .add-btn{grid-row:auto}
+.mini-media .petals{width:100%;height:100%;justify-content:center;align-items:center;margin:0;background:#f8dbe6;zoom:1.8}
+.petals i:first-child{transform:scaleX(-1)}.petals i:nth-child(2){transform:rotate(-45deg)}.petals i:last-child{transform:none}.thumb .petals{justify-content:center;margin:0}
+
+/* ===== الفوتر ===== */
+footer{align-items:center;gap:18px;padding:40px 16px calc(110px + env(safe-area-inset-bottom));margin-top:48px;border-radius:48px 48px 0 0}
+footer #info{width:100%;max-width:820px;margin:0;padding:0;text-align:initial}
+footer .visit{max-width:none;background:rgba(255,249,233,.07);border:1px solid rgba(255,249,233,.18);display:grid;gap:22px}
+footer .tiles,footer .social{margin:0}
+footer #footerText{width:100%;max-width:820px;margin:0;padding-top:18px;border-top:1px solid rgba(255,249,233,.2);text-align:center;font-size:13px;opacity:.85}
+@media(min-width:760px){footer .visit{grid-template-columns:1.2fr 1fr;align-items:center;padding:32px}footer .social{grid-column:1/-1}}
+.cart-bar{border:1.5px solid rgba(255,249,233,.45)}
+/* فوتر مصغّر */
+footer{gap:10px;margin-top:32px;padding:22px 14px calc(84px + env(safe-area-inset-bottom));border-radius:30px 30px 0 0}
+footer>img{width:84px}
+footer .visit{max-width:440px;margin:0 auto;padding:14px;gap:10px;border-radius:28px 8px}
+footer .visit h2{font-size:17px;margin-bottom:4px}
+footer .visit-hours p{font-size:12.5px;padding:2px 0}
+footer .tiles{gap:8px;grid-template-columns:1fr 1fr}
+footer .tile{display:grid;grid-template-columns:auto 1fr;align-content:center;column-gap:8px;gap:0 8px;padding:8px 10px;text-align:right;border-radius:16px 5px}
+footer .tile svg{grid-row:span 2;align-self:center;width:18px;height:18px}
+footer .tile small{font-size:10.5px}
+footer .tile strong{font-size:12px;overflow-wrap:anywhere}
+footer .social p{display:none}
+footer .social a{width:36px;height:36px}
+footer .social svg{width:17px;height:17px}
+footer #footerText{max-width:440px;padding-top:10px;font-size:11.5px}
+@media(min-width:760px){footer .visit{max-width:760px;grid-template-columns:1fr 1fr;padding:18px 22px;column-gap:28px}footer #footerText{max-width:760px}}
+/* ترتيب الفوتر */
+footer{gap:0;padding:30px 20px calc(88px + env(safe-area-inset-bottom))}
+footer>img{width:104px;order:0;margin:0 auto}
+footer .slogan{font-family:'El Messiri','Tajawal',sans-serif;font-size:17px;margin:12px 0 4px;text-align:center}
+footer #info{margin-top:18px}
+footer .visit{display:grid;gap:0;background:none;border:0;border-radius:0;padding:0;max-width:340px;text-align:center}
+footer .visit>*{margin:0;padding:20px 0;border-top:1px solid rgba(255,249,233,.16)}
+footer .visit h2,footer .social p{display:block;font-family:'El Messiri','Tajawal',sans-serif;font-size:16px;font-weight:700;color:#ffb3cf;opacity:1;margin:0 0 12px;text-align:center}
+footer .visit-hours p{justify-content:space-between;font-size:13px;padding:4px 0}
+footer .visit-hours i{display:none}
+footer .tiles{display:flex;flex-direction:column;gap:14px;align-items:center}
+footer .tiles::before{content:"تواصل معنا";font-family:'El Messiri','Tajawal',sans-serif;font-size:16px;font-weight:700;color:#ffb3cf}
+footer .tile{display:flex;flex-direction:row;align-items:center;gap:8px;padding:0;background:none;color:var(--cream);border-radius:0;text-align:center}
+footer .tile small{display:none}
+footer .tile svg{color:#ffb3cf;flex:none}
+footer .tile strong{font-size:13px;font-weight:500}
+footer .social a{width:40px;height:40px}
+footer .social div{gap:12px}
+footer #footerText{max-width:340px;padding-top:16px}
+@media(min-width:760px){
+footer .visit{max-width:860px;grid-template-columns:1fr 1fr 1fr;align-items:start;border-block:1px solid rgba(255,249,233,.16)}
+footer .visit>*{border:0;padding:24px 28px;height:100%}
+footer .visit>*+*{border-inline-start:1px solid rgba(255,249,233,.16)}
+footer .social{grid-column:auto}
+footer #footerText{max-width:860px;border:0}}
+@media(min-width:760px){footer .social{padding-inline:14px!important}footer .social div{gap:8px;flex-wrap:nowrap}footer .social a{width:38px;height:38px}}
+/* تساوي البطاقات المميزة + الشارات */
+.dish{width:100%}
+.mini-media{position:relative}
+.mini-media>.badge{position:absolute;top:auto;left:50%;right:auto;bottom:8px;transform:translateX(-50%);width:max-content;height:auto;object-fit:initial;margin:0;z-index:2}
+.badge.new{background:var(--gold);color:var(--cream);outline:1px solid var(--cream)}
+.dish-media{outline:0}
+.mini{border:0}
+.dish .badge{height:26px;line-height:26px;padding-block:0}
+@media(min-width:800px){.dish-body{justify-content:flex-start}.dish-body:not(:has(.badge))::before{content:"";height:26px;flex:none}}
 </style>
 </head>
 <body>
@@ -438,10 +506,10 @@ body.lock{overflow:hidden}
 
 <script>
 /* ============================================================
-    إعدادات المطعم — هذا هو الجزء الوحيد الذي تعدله لكل عميل
+   ⚙️ إعدادات المطعم — هذا هو الجزء الوحيد الذي تعدّله لكل عميل
    ============================================================ */
 const CONFIG = {
-  pageTitle: "لوز وسكر | قائمة الحلويات",
+  pageTitle: "لوز وسكر | المنيو",
   name:      "حلاوة تفرّح القلب",
   tagline:   "صنع بحب، ويُقدَّم بحب",
   logo:      "logo.webp",
@@ -449,15 +517,15 @@ const CONFIG = {
   heroImage: "",              // مثال: "images/hero.jpg" (ضع الصورة داخل مجلد images)
   footer:    "لوز وسكر",
   currency:  "ر.س",
-  whatsapp:  "966552931121",   // غيّره لرقم العميل بصيغة دولية
+  whatsapp:  "966500000000",   // غيّره لرقم العميل بصيغة دولية
   showPrices: true,
   offers: {
-    enabled: true, title: "العروض", subtitle: "هدية تليق بالمناسبة",
+    enabled: false, title: "العروض", subtitle: "هدية تليق بالمناسبة",
     items: [{ type: "product", title: "علبة الضيافة", desc: "علبة مشكّلة من 12 قطعة بين الكنافة والبقلاوة والتمر المحشي.", image: "", badge: "الأوفر", newPrice: 99, oldPrice: 120, until: "لفترة محدودة" }]
   },
   info: {
-    phone:    "0552931121",
-    location: "جدة - حي السنابل - شارع سعيد بن ثابت الانصاري ",
+    phone:    "0500000000",
+    location: "جدة، حي ... ، شارع ...",
     hours: [
       { days: "السبت – الخميس", time: "2:00 م – 12:00 ص" },
       { days: "الجمعة",         time: "3:00 م – 1:00 ص" }
@@ -465,35 +533,47 @@ const CONFIG = {
     delivery: true,
     pickup:   true,
     deliveryFee:  12,
-    deliveryNote: "التوصيل داخل الحي فقط",
-    mapsUrl:   "https://maps.app.goo.gl/rRQA1xu5Juewaiwg9?g_st=ic",
-    instagram: "https://www.instagram.com",   // اسم المستخدم أو الرابط الكامل، و "" لإخفاء الأيقونة
-    tiktok:    "https://www.tiktok.com",
-    snapchat:  "https://www.snapchat.com",
-    x:         "https://x.com"
+    deliveryNote: "التوصيل داخل المدينة فقط",
+    mapsUrl:   "https://maps.google.com/?q=",
+    instagram: "#",   // اسم المستخدم أو الرابط الكامل، و "" لإخفاء الأيقونة
+    tiktok:    "#",
+    snapchat:  "#",
+    x:         "#"
   },
   categories: [
-    { id: "eastern", title: "الحلويات الشرقية", subtitle: "بالسمن البلدي والقشطة", layout: "cards", items: [
-        { name: "كنافة نابلسية", desc: "جبنة بيضاء ذائبة تحت كنافة ذهبية مقرمشة وقطر خفيف.", image: "sw_kn.webp", icon: "🧀", price: 28, badge: { text: "الأكثر طلباً", type: "chef" }, tags: [{ icon: "🧀", label: "جبنة نابلسية" }, { icon: "🍯", label: "قطر" }, { icon: "🥜", label: "فستق" }] },
-        { name: "بسبوسة بالقشطة", desc: "بسبوسة طرية بالسميد وجوز الهند تعلوها قشطة طازجة.", image: "sw_bs.webp", icon: "🍮", price: 18, badge: { text: "جديد", type: "new" }, tags: [{ icon: "🥥", label: "جوز هند" }, { icon: "🥛", label: "قشطة" }] }
+    { id: "eastern", title: "الحلويات الشرقية", subtitle: "", layout: "cards", items: [
+        {"name": "كنافة بخلطتنا الخاصة", "badge": {"text": "الأكثر طلباً", "type": "chef"}, "image": "sw_kn.webp", "price": 20},
+        {"name": "بسبوسة محشية", "image": "sw_bs.webp", "price": 20}
       ] },
-    { id: "cakes", title: "الكيك والتورتات", subtitle: "", layout: "grid", items: [
-        { name: "تشيز كيك فراولة", image: "sw_stro.webp", icon: "🍰", price: 26 },
-        { name: "تورتة شوكولاتة", image: "sw_kb.webp", icon: "🎂", price: 30 },
-        { name: "ريد فلفت", image: "sw_tir.webp", icon: "🍰", price: 28 },
-        { name: "تيراميسو", image: "sw_red.webp", icon: "🍮", price: 24 },
-        { name: "ميلفاي", image: "sw_tort.webp", icon: "🥧", price: 22 },
-        { name: "كب كيك", image: "sw_mil.webp", icon: "🧁", price: 12 }
+    { id: "sweets", title: "الحلويات", subtitle: "", layout: "grid", items: [
+        {"name": "ماتيلدا كيك", "price": 20},
+        {"name": "كيكة بستاشيو", "badge": {"text": "جديد", "type": "new"}, "price": 20},
+        {"name": "تيراميسو", "image": "sw_red.webp", "price": 20},
+        {"name": "كوكنت فراولة", "price": 20},
+        {"name": "كوكنت مانجو", "price": 20},
+        {"name": "دولتشي كيك", "price": 20},
+        {"name": "كيكة التمر بالبيكان", "price": 20},
+        {"name": "ترافل مانجو", "sizes": [["صغير", 20], ["وسط", 23]]},
+        {"name": "تشيز كيك كامل", "price": 55},
+        {"name": "كيكة الزعفران", "price": 18},
+        {"name": "قطايف مكسرات", "price": 3},
+        {"name": "قطايف بحشوة الجبن", "price": 3},
+        {"name": "سينابون", "price": 10}
       ] },
-    { id: "waffle", title: "الوافل والكريب", subtitle: "تُحضَّر عند الطلب", layout: "grid", items: [
-        { name: "وافل نوتيلا", image: "sw_wf.webp", icon: "🧇", price: 22 },
-        { name: "كريب فراولة", image: "sw_qr.webp", icon: "🥞", price: 20 },
-        { name: "بان كيك", image: "sw_ban.webp", icon: "🥞", price: 24 }
+    { id: "savory", title: "الموالح", subtitle: "", layout: "grid", items: [
+        {"name": "معجنات", "sizes": [["كبير", 60], ["وسط", 35], ["صغير", 20]]},
+        {"name": "سمبوسة", "sizes": [["كبير", 60], ["وسط", 30], ["صغير", 20]], "choices": ["دجاج", "لحم"]},
+        {"name": "سمبوسة جبن سائل", "sizes": [["كبير", 50], ["وسط", 30], ["صغير", 20], ["ميني", 10]]},
+        {"name": "ورق عنب صحن", "sizes": [["كبير", 30], ["صغير", 20]]},
+        {"name": "مسخن الدجاج", "sizes": [["كبير", 60], ["وسط", 30], ["صغير", 20]]},
+        {"name": "كبة", "sizes": [["كبير", 50], ["وسط", 25], ["صغير", 15]], "choices": ["دجاج", "لحم"]},
+        {"name": "بكس", "sizes": [["كبير", 80], ["وسط", 60], ["صغير", 30]]}
       ] },
-    { id: "gift", title: "علب الهدايا", subtitle: "", layout: "grid", items: [
-        { name: "علبة بقلاوة", image: "sw_bq.webp", icon: "🎁", price: 85 },
-        { name: "علبة تمر محشي", image: "sw_tm.webp", icon: "🎁", price: 60 },
-        { name: "علبة مشكّلة", image: "sw_mix.webp", icon: "🎁", price: 120 }
+    { id: "drinks", title: "المشروبات", subtitle: "", layout: "grid", items: [
+        {"name": "قهوة عربية دلة", "sizes": [["كبير", 50], ["صغير", 30]]},
+        {"name": "كوب قهوة", "sizes": [["كبير", 8], ["صغير", 5]]},
+        {"name": "قهوة اليوم", "price": 6},
+        {"name": "قهوة V6", "price": 11}
       ] }
   ]
 };
@@ -509,7 +589,7 @@ const money = n => `${n} ${CONFIG.currency}`;
 document.title = CONFIG.pageTitle;
 $('heroTitle').textContent = CONFIG.name;
 $('heroTagline').textContent = CONFIG.tagline;
-$('footerText').textContent = CONFIG.footer;
+$('footerText').textContent = `© ${new Date().getFullYear()} ${CONFIG.footer} — جميع الحقوق محفوظة`;
 if (CONFIG.logo) { const f = new Image(); f.src = CONFIG.logo; f.alt = ''; document.querySelector('footer').prepend(f); }
 if (CONFIG.heroImage) $('heroBg').style.backgroundImage = `url("${CONFIG.heroImage}")`;
 if (CONFIG.logo) {
@@ -558,15 +638,41 @@ CONFIG.categories.forEach(cat => {
   if (cat.layout === 'grid') {
     const g = el('div', 'grid');
     cat.items.forEach(it => {
-      it.__id = ++uid; items[it.__id] = it;
-      const c = el('article', 'mini');
-      const m = el('div', 'mini-media'); m.append(media(it));
-      const b = el('div', 'mini-body', `<span>${it.name}</span>`);
-      if (CONFIG.showPrices && it.price != null) b.insertAdjacentHTML('beforeend', priceHtml(it.price));
-      if (cartOn) b.append(addBtn(it));
-      c.append(m, b); g.append(c);
+      const row = el('article', 'mini');
+      const thumb = el('div', 'mini-media');
+      if (it.image) thumb.append(media(it)); else thumb.innerHTML = '<div class="petals"><i></i><i></i><i></i></div>';
+      const info = el('div', 'mini-body', `<span>${it.name}</span>`);
+      const price = el('span'), picked = {};
+      const cur = { __id: 0 };
+      const variants = {};
+      const sizes = it.sizes || [['', it.price]], fills = it.choices || [''];
+      sizes.forEach(([sz, p]) => fills.forEach(f => {
+        const extra = [f, sz].filter(Boolean).join(' - ');
+        const id = ++uid;
+        items[id] = { name: extra ? `${it.name} (${extra})` : it.name, price: p };
+        variants[sz + '|' + f] = id;
+      }));
+      const update = () => { cur.__id = variants[picked.size + '|' + picked.fill]; price.innerHTML = CONFIG.showPrices ? priceHtml(items[cur.__id].price) : ''; };
+      const chips = (key, values) => {
+        picked[key] = values[0];
+        if (values.length < 2) return;
+        const box = el('div', 'chips');
+        values.forEach((v, n) => {
+          const c = el('button', n ? '' : 'on', v); c.type = 'button'; c.setAttribute('aria-pressed', !n);
+          c.onclick = () => { picked[key] = v; [...box.children].forEach(x => (x.classList.toggle('on', x === c), x.setAttribute('aria-pressed', x === c))); update(); };
+          box.append(c);
+        });
+        info.append(box);
+      };
+      chips('fill', fills); chips('size', sizes.map(x => x[0]));
+      update();
+      price.className = 'pr'; info.append(price);
+      if (cartOn) info.append(addBtn(cur));
+      if (it.badge) thumb.append(el('span', `badge ${it.badge.type || 'chef'}`, it.badge.text));
+      row.append(thumb, info); g.append(row);
     });
     sec.append(g);
+
   } else {
     cat.items.forEach(it => {
       it.__id = ++uid; items[it.__id] = it;
@@ -665,7 +771,7 @@ if (O && O.enabled && O.items && O.items.length) {
   if (soc) h += `<div class="social"><p>تابعنا</p><div>${soc}</div></div>`;
 
   if (!h) return;
-  const box = $('info'); box.innerHTML = `<div class="visit">${h}</div>`; box.hidden = false;
+  const box = $('info'); box.innerHTML = `<div class="visit">${h}</div>`; box.hidden = false; document.querySelector('footer').insertBefore(box, $('footerText')); box.insertAdjacentHTML('beforebegin', '<p class="slogan">صُنع بإتقان، ويُقدَّم بحب</p>');
   drawer.insertAdjacentHTML('beforeend', '<a href="#info">معلومات المطعم</a>');
 })();
 
